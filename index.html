@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jihed Bouazizi | Cloud-Native Engineer</title>
+  <meta name="description" content="Jihed Bouazizi, Cloud-Native Engineer working with OpenShift, Kubernetes, Quarkus, Kafka and Keycloak.">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (t) document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#top">JB</a>
+    <nav>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="theme-toggle" class="icon-btn" aria-label="Toggle dark mode" type="button">◐</button>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <p class="eyebrow">Cloud-Native Engineer</p>
+      <h1>Jihed Bouazizi</h1>
+      <p class="lead">
+        I build and run cloud-native platforms: OpenShift clusters, GitOps pipelines,
+        and Quarkus microservices secured with Keycloak and traced end to end.
+        Based in Tunis, Tunisia.
+      </p>
+      <div class="cta">
+        <a class="btn primary" href="#contact">Get in touch</a>
+        <a class="btn" href="https://github.com/JihedBouazizi" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://linkedin.com/in/jihed-bouazizi/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>Cloud-Native Engineer</h3>
+          <span class="date">Jul 2026 – Present</span>
+        </div>
+        <p class="meta">LinSoft · Full-time · Tunis, Tunisia</p>
+        <p class="tags">OpenShift · Quarkus · Kafka · Keycloak</p>
+        <ul>
+          <li>Continued full-time after a Jan–Jul 2026 internship, taking ownership of the OpenShift platform and CI/CD pipeline built during that period.</li>
+          <li>Deployed and configured a highly available Red Hat Identity Management (IdM) domain with a primary server and replica, providing centralized authentication, DNS, and access policy for the infrastructure.</li>
+        </ul>
+      </article>
+
+      <article class="item">
+        <div class="item-head">
+          <h3>Platform &amp; Cloud-Native Engineer</h3>
+          <span class="date">Jan 2026 – Jul 2026</span>
+        </div>
+        <p class="meta">LinSoft · Intern · Tunis, Tunisia</p>
+        <p class="tags">OpenShift · Quarkus · Kafka · Keycloak</p>
+        <ul>
+          <li>Provisioned a production-grade OpenShift cluster (UPI model) across 6 nodes, reducing manual configuration time by 40% through scripted infrastructure setup.</li>
+          <li>Migrated a distributed microservices application (8 services) from Kubernetes to OpenShift, adapting workloads to Routes, SCCs, and RBAC with zero downtime.</li>
+          <li>Built a full CI/CD pipeline with Tekton and Argo CD (GitOps), cutting deployment lead time from hours to under 10 minutes.</li>
+          <li>Developed a reactive API Gateway in Quarkus with Redis-backed rate limiting and Keycloak OIDC, reducing unauthorized request load by 60%.</li>
+          <li>Implemented distributed tracing across all services using OpenTelemetry and Jaeger, reducing mean time to diagnose production issues by 50%.</li>
+          <li>Implemented event-driven communication between 5 microservices using Apache Kafka, enabling asynchronous processing for notifications and mailing services and reducing inter-service coupling.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <article class="item">
+        <div class="item-head">
+          <h3>Private Cloud Infrastructure</h3>
+          <span class="date">Nov 2024 – May 2025</span>
+        </div>
+        <p class="tags">OpenStack · Ansible · Kubernetes · Docker</p>
+        <ul>
+          <li>Deployed a fully functional private cloud using OpenStack across 4 physical nodes, providing compute, storage, and networking services for a team of 5 developers.</li>
+          <li>Automated infrastructure provisioning with Ansible and Heat templates, reducing environment setup time from 3 hours to under 20 minutes.</li>
+          <li>Containerized a full-stack Spring Boot + Angular application using Docker and orchestrated it on a 3-node Kubernetes cluster with rolling updates and health checks.</li>
+        </ul>
+      </article>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="grid">
+        <div class="card">
+          <h3>Cloud &amp; Platform Engineering</h3>
+          <p>OpenShift, OpenStack, Kubernetes, Docker, Podman, Argo CD, Tekton, Ansible, Helm</p>
+        </div>
+        <div class="card">
+          <h3>Backend &amp; Microservices</h3>
+          <p>Quarkus, SpringBoot, Redis, Apache Kafka, Keycloak</p>
+        </div>
+        <div class="card">
+          <h3>Infrastructure &amp; Systems</h3>
+          <p>Red Hat Enterprise Linux, Red Hat Identity Management, KVM, DHCP, DNS, HAProxy, Apache HTTP Server, NFS</p>
+        </div>
+        <div class="card">
+          <h3>Observability</h3>
+          <p>OpenTelemetry, Jaeger, Prometheus, Grafana</p>
+        </div>
+        <div class="card">
+          <h3>Developer Tools</h3>
+          <p>Git, GitLab, Gitea, Gogs</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="certifications">
+      <h2>Certifications</h2>
+      <ul class="plain">
+        <li><span>Red Hat Certified System Administrator in Linux (EX200)</span><span class="date">September 2026</span></li>
+        <li><span>Red Hat Certified Developer in Cloud-native Applications (EX188)</span><span class="date">October 2026</span></li>
+        <li><span>Red Hat Certified Advanced Developer in Cloud-native Applications (EX288)</span><span class="date">October 2026</span></li>
+        <li><span>Red Hat Certified Engineer in Cloud-native Applications</span><span class="date">October 2026</span></li>
+        <li><span>Red Hat Certified Specialist in Identity Management</span><span class="date">November 2026</span></li>
+      </ul>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <article class="item">
+        <div class="item-head">
+          <h3>Engineering Degree</h3>
+          <span class="date">Sep 2021 – Jul 2026</span>
+        </div>
+        <p class="meta">The Private Higher School of Engineering and Technology (ESPRIT) · Ariana, Tunisia</p>
+      </article>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Open to conversations about cloud-native and platform engineering work.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:jihed.bouazizi@outlook.com">jihed.bouazizi@outlook.com</a>
+        <a class="btn" href="https://linkedin.com/in/jihed-bouazizi/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/JihedBouazizi" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© <span id="year">2026</span> Jihed Bouazizi</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
