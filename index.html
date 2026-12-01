@@ -4,174 +4,309 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jihed Bouazizi | Cloud-Native Engineer</title>
-  <meta name="description" content="Jihed Bouazizi, Cloud-Native Engineer working with OpenShift, Kubernetes, Quarkus, Kafka and Keycloak.">
-  <meta name="theme-color" content="#0a0a0a">
+  <meta name="description" content="Jihed Bouazizi, cloud-native engineer. OpenShift platforms, GitOps delivery, Quarkus services secured with Keycloak. Five Red Hat certifications.">
+  <meta name="theme-color" content="#000000">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Display:wght@500;700;800;900&family=Red+Hat+Text:wght@400;500;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
+  <a class="skip" href="#experience">Skip to content</a>
+
   <header class="nav">
-    <a class="brand" href="#top"><span class="dot"></span>jihed<span class="slash">/</span>bouazizi</a>
-    <nav>
-      <a href="#experience">Experience</a>
-      <a href="#projects">Projects</a>
-      <a href="#skills">Skills</a>
-      <a href="#certifications">Certifications</a>
-      <a href="#contact">Contact</a>
-    </nav>
+    <div class="nav-inner">
+      <a class="brand" href="#top">Jihed Bouazizi</a>
+      <nav aria-label="Sections">
+        <a href="#experience">Experience</a>
+        <a href="#projects">Project</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact" class="nav-contact">Contact</a>
+      </nav>
+    </div>
   </header>
 
   <main id="top">
+    <!-- HERO -->
     <section class="hero">
-      <p class="eyebrow">$ whoami</p>
-      <h1>Jihed Bouazizi</h1>
-      <p class="typing-line">
-        <span class="prefix">Cloud-Native Engineer working with</span>
-        <span class="typed" id="typed" aria-live="off">OpenShift</span><span class="cursor" aria-hidden="true"></span>
-      </p>
-      <p class="lead">
-        My work centers on replacing manual infrastructure setup with scripted, observable
-        and repeatable systems: OpenShift clusters, GitOps pipelines, and Quarkus
-        microservices secured with Keycloak. Five Red Hat certifications, based in Tunis, Tunisia.
-      </p>
-      <div class="cta">
-        <a class="btn primary" href="#contact">Get in touch</a>
-        <a class="btn" href="https://github.com/JihedBouazizi" target="_blank" rel="noopener">GitHub</a>
-        <a class="btn" href="https://linkedin.com/in/jihed-bouazizi/" target="_blank" rel="noopener">LinkedIn</a>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="role">Cloud-native engineer</p>
+          <h1>Jihed Bouazizi</h1>
+          <p class="typing" aria-label="Working with OpenShift, Kubernetes, Quarkus, Kafka and Keycloak">
+            <span class="typing-prefix" aria-hidden="true">Working with</span>
+            <span class="typed" id="typed" aria-hidden="true">OpenShift</span><span class="cursor" aria-hidden="true"></span>
+          </p>
+          <p class="lead">
+            I build and run OpenShift platforms: clusters provisioned by script, GitOps delivery,
+            and Quarkus services secured with Keycloak and traced end to end.
+          </p>
+          <div class="cta">
+            <a class="btn btn-red" href="mailto:jihed.bouazizi@outlook.com">Email me</a>
+            <a class="textlink" href="https://github.com/JihedBouazizi" target="_blank" rel="noopener">GitHub</a>
+            <a class="textlink" href="https://linkedin.com/in/jihed-bouazizi/" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
+          <p class="hero-meta">Based in Tunis, Tunisia. Five Red Hat certifications.</p>
+        </div>
+
+        <figure class="platform">
+          <svg id="platform-svg" viewBox="0 0 560 500" role="group" aria-label="Diagram of the platform I built at LinSoft. Select a part to read what I did.">
+            <!-- connections -->
+            <g class="links" fill="none" stroke-linecap="round">
+              <path class="link" pathLength="1" style="--d:.2s" d="M252 99 L308 99"/>
+              <path class="link" pathLength="1" style="--d:.35s" d="M142 134 L142 178"/>
+              <path class="link" pathLength="1" style="--d:.5s" d="M142 262 L142 306"/>
+              <path class="link" pathLength="1" style="--d:.5s" d="M418 262 L418 306"/>
+              <path class="link link-red" pathLength="1" style="--d:.7s" d="M280 424 L280 400"/>
+            </g>
+
+            <!-- cluster -->
+            <g class="node node-cluster" tabindex="0" role="button" style="--i:0"
+               data-title="OpenShift cluster"
+               data-text="Production-grade cluster on 6 nodes, built with the UPI model and provisioned by script. Manual configuration time dropped by 40%.">
+              <rect class="box" x="8" y="8" width="544" height="388" rx="18"/>
+              <text class="t-cluster" x="32" y="40">OpenShift cluster</text>
+              <text class="t-sub" x="528" y="40" text-anchor="end">6 nodes, UPI</text>
+            </g>
+
+            <g class="node" tabindex="0" role="button" style="--i:1"
+               data-title="API Gateway"
+               data-text="Reactive gateway in Quarkus with Redis-backed rate limiting and Keycloak OIDC. Unauthorized request load dropped by 60%.">
+              <rect class="box" x="32" y="64" width="220" height="70" rx="10"/>
+              <text class="t-title" x="50" y="94">API Gateway</text>
+              <text class="t-sub" x="50" y="116">Quarkus, Redis, rate limits</text>
+            </g>
+
+            <g class="node" tabindex="0" role="button" style="--i:2"
+               data-title="Keycloak"
+               data-text="OIDC sign-in for the gateway, so every request is authenticated before it reaches a service.">
+              <rect class="box" x="308" y="64" width="220" height="70" rx="10"/>
+              <text class="t-title" x="326" y="94">Keycloak</text>
+              <text class="t-sub" x="326" y="116">OIDC sign-in</text>
+            </g>
+
+            <g class="node" tabindex="0" role="button" style="--i:3"
+               data-title="8 microservices"
+               data-text="Distributed application moved from Kubernetes to OpenShift. Workloads adapted to Routes, SCCs and RBAC, with zero downtime.">
+              <rect class="box" x="32" y="178" width="496" height="84" rx="10"/>
+              <text class="t-title" x="50" y="216">8 microservices</text>
+              <text class="t-sub" x="50" y="238">Moved from Kubernetes</text>
+              <g class="squares">
+                <rect x="214" y="198" width="28" height="28" rx="5"/>
+                <rect x="252" y="198" width="28" height="28" rx="5"/>
+                <rect x="290" y="198" width="28" height="28" rx="5"/>
+                <rect x="328" y="198" width="28" height="28" rx="5"/>
+                <rect x="366" y="198" width="28" height="28" rx="5"/>
+                <rect x="404" y="198" width="28" height="28" rx="5"/>
+                <rect x="442" y="198" width="28" height="28" rx="5"/>
+                <rect x="480" y="198" width="28" height="28" rx="5"/>
+              </g>
+            </g>
+
+            <g class="node" tabindex="0" role="button" style="--i:4"
+               data-title="Apache Kafka"
+               data-text="Event-driven messaging between 5 microservices. Notifications and mailing run asynchronously, so the services are less tightly coupled.">
+              <rect class="box" x="32" y="306" width="220" height="70" rx="10"/>
+              <text class="t-title" x="50" y="336">Apache Kafka</text>
+              <text class="t-sub" x="50" y="358">5 services, async</text>
+            </g>
+
+            <g class="node" tabindex="0" role="button" style="--i:5"
+               data-title="Distributed tracing"
+               data-text="OpenTelemetry and Jaeger across all services. Mean time to diagnose production issues dropped by 50%.">
+              <rect class="box" x="308" y="306" width="220" height="70" rx="10"/>
+              <text class="t-title" x="326" y="336">Tracing</text>
+              <text class="t-sub" x="326" y="358">OpenTelemetry, Jaeger</text>
+            </g>
+
+            <g class="node node-pipe" tabindex="0" role="button" style="--i:6"
+               data-title="GitOps pipeline"
+               data-text="Full CI/CD with Tekton and Argo CD. Deployment lead time went from hours to under 10 minutes.">
+              <rect class="box" x="32" y="424" width="496" height="56" rx="10"/>
+              <text class="t-title" x="52" y="458">GitOps pipeline</text>
+              <text class="t-sub" x="508" y="457" text-anchor="end">Tekton builds, Argo CD deploys</text>
+            </g>
+
+            <!-- data packets -->
+            <g class="packets" fill="#ee0000">
+              <circle r="3.5"><animateMotion dur="2.2s" begin="2.8s" repeatCount="indefinite" path="M252 99 L308 99"/></circle>
+              <circle r="3.5"><animateMotion dur="2.2s" begin="3.1s" repeatCount="indefinite" path="M142 134 L142 178"/></circle>
+              <circle r="3.5"><animateMotion dur="2.2s" begin="3.4s" repeatCount="indefinite" path="M142 262 L142 306"/></circle>
+              <circle r="3.5"><animateMotion dur="2.2s" begin="3.7s" repeatCount="indefinite" path="M418 262 L418 306"/></circle>
+              <circle r="3.5"><animateMotion dur="2.2s" begin="2.9s" repeatCount="indefinite" path="M280 424 L280 400"/></circle>
+            </g>
+          </svg>
+          <figcaption class="readout" id="readout" aria-live="polite">
+            <strong id="readout-title">What I built at LinSoft</strong>
+            <span id="readout-text">Hover or tap any part of the platform to see what I did and the result.</span>
+          </figcaption>
+        </figure>
       </div>
     </section>
 
-    <section id="experience">
-      <h2 class="reveal"><span class="num">01</span> Experience</h2>
+    <!-- EXPERIENCE -->
+    <section id="experience" class="band band-paper">
+      <div class="wrap">
+        <h2 class="reveal">Experience</h2>
 
-      <article class="item card reveal">
-        <div class="item-head">
-          <h3>Cloud-Native Engineer</h3>
-          <span class="date">Jul 2026 – Present</span>
-        </div>
-        <p class="meta">LinSoft · Full-time · Tunis, Tunisia</p>
-        <p class="chips"><span>OpenShift</span><span>Quarkus</span><span>Kafka</span><span>Keycloak</span></p>
-        <ul>
-          <li>Continued full-time after a Jan–Jul 2026 internship, taking ownership of the OpenShift platform and CI/CD pipeline built during that period.</li>
-          <li>Deployed and configured a highly available Red Hat Identity Management (IdM) domain with a primary server and replica, providing centralized authentication, DNS, and access policy for the infrastructure.</li>
-        </ul>
-      </article>
+        <article class="entry reveal">
+          <header class="entry-head">
+            <h3>Cloud-Native Engineer</h3>
+            <p class="where">LinSoft, Tunis</p>
+            <p class="when">Jul 2026 to present, full-time</p>
+            <p class="stack">OpenShift, Quarkus, Kafka, Keycloak</p>
+          </header>
+          <ul class="points">
+            <li>Stayed on full-time after the internship and took ownership of the OpenShift platform and CI/CD pipeline I built during it.</li>
+            <li>Deployed a highly available <mark>Red Hat Identity Management (IdM)</mark> domain with a primary server and a replica, giving the infrastructure central authentication, DNS and access policy.</li>
+          </ul>
+        </article>
 
-      <article class="item card reveal">
-        <div class="item-head">
-          <h3>Platform &amp; Cloud-Native Engineer</h3>
-          <span class="date">Jan 2026 – Jul 2026</span>
-        </div>
-        <p class="meta">LinSoft · Intern · Tunis, Tunisia</p>
-        <p class="chips"><span>OpenShift</span><span>Quarkus</span><span>Kafka</span><span>Keycloak</span></p>
-        <ul>
-          <li>Provisioned a production-grade OpenShift cluster (UPI model) across 6 nodes, reducing manual configuration time by <strong>40%</strong> through scripted infrastructure setup.</li>
-          <li>Migrated a distributed microservices application (8 services) from Kubernetes to OpenShift, adapting workloads to Routes, SCCs, and RBAC with <strong>zero downtime</strong>.</li>
-          <li>Built a full CI/CD pipeline with Tekton and Argo CD (GitOps), cutting deployment lead time from hours to <strong>under 10 minutes</strong>.</li>
-          <li>Developed a reactive API Gateway in Quarkus with Redis-backed rate limiting and Keycloak OIDC, reducing unauthorized request load by <strong>60%</strong>.</li>
-          <li>Implemented distributed tracing across all services using OpenTelemetry and Jaeger, reducing mean time to diagnose production issues by <strong>50%</strong>.</li>
-          <li>Implemented event-driven communication between 5 microservices using Apache Kafka, enabling asynchronous processing for notifications and mailing services and reducing inter-service coupling.</li>
-        </ul>
-      </article>
-    </section>
-
-    <section id="projects">
-      <h2 class="reveal"><span class="num">02</span> Projects</h2>
-      <article class="item card reveal">
-        <div class="item-head">
-          <h3>Private Cloud Infrastructure</h3>
-          <span class="date">Nov 2024 – May 2025</span>
-        </div>
-        <p class="chips"><span>OpenStack</span><span>Ansible</span><span>Kubernetes</span><span>Docker</span></p>
-        <ul>
-          <li>Deployed a fully functional private cloud using OpenStack across 4 physical nodes, providing compute, storage, and networking services for a team of 5 developers.</li>
-          <li>Automated infrastructure provisioning with Ansible and Heat templates, reducing environment setup time from 3 hours to <strong>under 20 minutes</strong>.</li>
-          <li>Containerized a full-stack Spring Boot + Angular application using Docker and orchestrated it on a 3-node Kubernetes cluster with rolling updates and health checks.</li>
-        </ul>
-      </article>
-    </section>
-
-    <section id="skills">
-      <h2 class="reveal"><span class="num">03</span> Technical Skills</h2>
-      <div class="grid">
-        <div class="card reveal">
-          <h3>Cloud &amp; Platform Engineering</h3>
-          <p class="chips"><span>OpenShift</span><span>OpenStack</span><span>Kubernetes</span><span>Docker</span><span>Podman</span><span>Argo CD</span><span>Tekton</span><span>Ansible</span><span>Helm</span></p>
-        </div>
-        <div class="card reveal">
-          <h3>Backend &amp; Microservices</h3>
-          <p class="chips"><span>Quarkus</span><span>SpringBoot</span><span>Redis</span><span>Apache Kafka</span><span>Keycloak</span></p>
-        </div>
-        <div class="card reveal">
-          <h3>Infrastructure &amp; Systems</h3>
-          <p class="chips"><span>Red Hat Enterprise Linux</span><span>Red Hat Identity Management</span><span>KVM</span><span>DHCP</span><span>DNS</span><span>HAProxy</span><span>Apache HTTP Server</span><span>NFS</span></p>
-        </div>
-        <div class="card reveal">
-          <h3>Observability</h3>
-          <p class="chips"><span>OpenTelemetry</span><span>Jaeger</span><span>Prometheus</span><span>Grafana</span></p>
-        </div>
-        <div class="card reveal">
-          <h3>Developer Tools</h3>
-          <p class="chips"><span>Git</span><span>GitLab</span><span>Gitea</span><span>Gogs</span></p>
-        </div>
+        <article class="entry reveal">
+          <header class="entry-head">
+            <h3>Platform &amp; Cloud-Native Engineer</h3>
+            <p class="where">LinSoft, Tunis</p>
+            <p class="when">Jan 2026 to Jul 2026, internship</p>
+            <p class="stack">OpenShift, Quarkus, Kafka, Keycloak</p>
+          </header>
+          <ul class="points">
+            <li>Provisioned a production-grade OpenShift cluster (UPI model) across 6 nodes, cutting manual configuration time by <mark>40%</mark> with scripted setup.</li>
+            <li>Migrated an 8-service distributed application from Kubernetes to OpenShift, adapting workloads to Routes, SCCs and RBAC with <mark>zero downtime</mark>.</li>
+            <li>Built a full CI/CD pipeline with Tekton and Argo CD (GitOps), taking deployments from hours to <mark>under 10 minutes</mark>.</li>
+            <li>Developed a reactive API Gateway in Quarkus with Redis-backed rate limiting and Keycloak OIDC, reducing unauthorized request load by <mark>60%</mark>.</li>
+            <li>Added distributed tracing across all services with OpenTelemetry and Jaeger, cutting mean time to diagnose production issues by <mark>50%</mark>.</li>
+            <li>Connected 5 microservices through Apache Kafka for asynchronous notifications and mailing, reducing coupling between services.</li>
+          </ul>
+        </article>
       </div>
     </section>
 
-    <section id="certifications">
-      <h2 class="reveal"><span class="num">04</span> Certifications</h2>
-      <div class="badges">
-        <div class="badge card reveal">
-          <span class="badge-code">EX200</span>
-          <h3>Red Hat Certified System Administrator in Linux</h3>
-          <p class="date">September 2026</p>
-        </div>
-        <div class="badge card reveal">
-          <span class="badge-code">EX188</span>
-          <h3>Red Hat Certified Developer in Cloud-native Applications</h3>
-          <p class="date">October 2026</p>
-        </div>
-        <div class="badge card reveal">
-          <span class="badge-code">EX288</span>
-          <h3>Red Hat Certified Advanced Developer in Cloud-native Applications</h3>
-          <p class="date">October 2026</p>
-        </div>
-        <div class="badge card reveal">
-          <span class="badge-code">RHCE</span>
-          <h3>Red Hat Certified Engineer in Cloud-native Applications</h3>
-          <p class="date">October 2026</p>
-        </div>
-        <div class="badge card reveal">
-          <span class="badge-code">IdM</span>
-          <h3>Red Hat Certified Specialist in Identity Management</h3>
-          <p class="date">November 2026</p>
-        </div>
+    <!-- PROJECT -->
+    <section id="projects" class="band band-paper band-follow">
+      <div class="wrap">
+        <h2 class="reveal">Project</h2>
+        <article class="entry reveal">
+          <header class="entry-head">
+            <h3>Private cloud infrastructure</h3>
+            <p class="when">Nov 2024 to May 2025</p>
+            <p class="stack">OpenStack, Ansible, Kubernetes, Docker</p>
+          </header>
+          <ul class="points">
+            <li>Deployed a working private cloud on OpenStack across 4 physical nodes, providing compute, storage and networking for a team of 5 developers.</li>
+            <li>Automated provisioning with Ansible and Heat templates, taking environment setup from 3 hours to <mark>under 20 minutes</mark>.</li>
+            <li>Containerized a full-stack Spring Boot and Angular application with Docker and ran it on a 3-node Kubernetes cluster with rolling updates and health checks.</li>
+          </ul>
+        </article>
       </div>
     </section>
 
-    <section id="education">
-      <h2 class="reveal"><span class="num">05</span> Education</h2>
-      <article class="item card reveal">
-        <div class="item-head">
-          <h3>Engineering Degree</h3>
-          <span class="date">Sep 2021 – Jul 2026</span>
-        </div>
-        <p class="meta">The Private Higher School of Engineering and Technology (ESPRIT) · Ariana, Tunisia</p>
-      </article>
+    <!-- CERTIFICATIONS -->
+    <section id="certifications" class="band band-ink">
+      <div class="wrap">
+        <h2 class="reveal">Certifications</h2>
+        <p class="band-intro reveal">Five Red Hat credentials earned in order between September and November 2026.</p>
+        <ol class="path reveal">
+          <li>
+            <span class="seal"><b>EX200</b></span>
+            <div class="cert-text">
+              <h3>Certified System Administrator in Linux</h3>
+              <p>September 2026</p>
+            </div>
+          </li>
+          <li>
+            <span class="seal"><b>EX188</b></span>
+            <div class="cert-text">
+              <h3>Certified Developer in Cloud-native Applications</h3>
+              <p>October 2026</p>
+            </div>
+          </li>
+          <li>
+            <span class="seal"><b>EX288</b></span>
+            <div class="cert-text">
+              <h3>Certified Advanced Developer in Cloud-native Applications</h3>
+              <p>October 2026</p>
+            </div>
+          </li>
+          <li>
+            <span class="seal"><b>RHCE</b></span>
+            <div class="cert-text">
+              <h3>Certified Engineer in Cloud-native Applications</h3>
+              <p>October 2026</p>
+            </div>
+          </li>
+          <li>
+            <span class="seal"><b>IdM</b></span>
+            <div class="cert-text">
+              <h3>Certified Specialist in Identity Management</h3>
+              <p>November 2026</p>
+            </div>
+          </li>
+        </ol>
+      </div>
     </section>
 
-    <section id="contact">
-      <h2 class="reveal"><span class="num">06</span> Contact</h2>
-      <p class="reveal">Open to conversations about cloud-native and platform engineering work.</p>
-      <div class="cta reveal">
-        <a class="btn primary" href="mailto:jihed.bouazizi@outlook.com">jihed.bouazizi@outlook.com</a>
-        <a class="btn" href="https://linkedin.com/in/jihed-bouazizi/" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="btn" href="https://github.com/JihedBouazizi" target="_blank" rel="noopener">GitHub</a>
+    <!-- SKILLS -->
+    <section id="skills" class="band band-white">
+      <div class="wrap">
+        <h2 class="reveal">Skills</h2>
+        <dl class="specs reveal">
+          <div>
+            <dt>Cloud and platform</dt>
+            <dd>OpenShift, OpenStack, Kubernetes, Docker, Podman, Argo CD, Tekton, Ansible, Helm</dd>
+          </div>
+          <div>
+            <dt>Backend and microservices</dt>
+            <dd>Quarkus, Spring Boot, Redis, Apache Kafka, Keycloak</dd>
+          </div>
+          <div>
+            <dt>Infrastructure and systems</dt>
+            <dd>Red Hat Enterprise Linux, Red Hat Identity Management, KVM, DHCP, DNS, HAProxy, Apache HTTP Server, NFS</dd>
+          </div>
+          <div>
+            <dt>Observability</dt>
+            <dd>OpenTelemetry, Jaeger, Prometheus, Grafana</dd>
+          </div>
+          <div>
+            <dt>Developer tools</dt>
+            <dd>Git, GitLab, Gitea, Gogs</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="band band-white band-follow">
+      <div class="wrap">
+        <h2 class="reveal">Education</h2>
+        <article class="entry reveal">
+          <header class="entry-head">
+            <h3>Engineering degree</h3>
+            <p class="when">Sep 2021 to Jul 2026</p>
+          </header>
+          <p class="school">The Private Higher School of Engineering and Technology (ESPRIT), Ariana, Tunisia</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+      <div class="wrap">
+        <p class="contact-lead reveal">Hiring for platform or cloud-native work? Write to me.</p>
+        <a class="contact-mail reveal" href="mailto:jihed.bouazizi@outlook.com">jihed.bouazizi@outlook.com</a>
+        <div class="cta reveal">
+          <a class="btn btn-black" href="https://linkedin.com/in/jihed-bouazizi/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-black" href="https://github.com/JihedBouazizi" target="_blank" rel="noopener">GitHub</a>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer>
-    <p>© <span id="year">2026</span> Jihed Bouazizi</p>
+  <footer class="foot">
+    <div class="wrap">
+      <p>&copy; <span id="year">2026</span> Jihed Bouazizi</p>
+    </div>
   </footer>
 
   <script src="script.js"></script>
